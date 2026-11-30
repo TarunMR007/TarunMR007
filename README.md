@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Tarun!
+# 👋 Hey, I'm Tarun
 
 💻 Developer | 🚀 Builder | 🌱 Learner
 
